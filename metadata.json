@@ -1,0 +1,7 @@
+{
+  "name": "NutriCal AI",
+  "description": "Un estimador inteligente de calorías que analiza tus comidas a través de fotos usando la IA de Gemini para ofrecer desgloses nutricionales detallados.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
